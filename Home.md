@@ -1,6 +1,6 @@
 Welcome to the vr-ladyrinth wiki!
 
-![The ladyrinth lads](https://github.com/Carlton7/vr-ladyrinth/blob/master/images/Labyrinth.jpeg)
+![The ladyrinth lads](https://github.com/Carlton7/vr-hide-and-go-leek/blob/master/images/leek.jpg)
 
 ## Dev Diaries
 #### Sprint 1
