@@ -4,7 +4,7 @@ Welcome to the vr-ladyrinth wiki!
 
 ## Dev Diaries
 #### Sprint 1
-[Day 1 - Retro](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/17-June-Retro)
+[Day 1 - Retro](https://github.com/Carlton7/vr-hide-and-go-leek/wiki/Retro---8th-July)
 
 [Day 2 - StandUp](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/18-June-StandUp)
 
