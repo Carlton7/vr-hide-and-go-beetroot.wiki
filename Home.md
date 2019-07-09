@@ -6,7 +6,7 @@ Welcome to the vr-ladyrinth wiki!
 #### Sprint 1
 [Day 1 - Retro](https://github.com/Carlton7/vr-hide-and-go-leek/wiki/Retro---8th-July)
 
-[Day 2 - StandUp](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/18-June-StandUp)
+[Day 2 - StandUp](https://github.com/Carlton7/vr-hide-and-go-leek/wiki/9th-July-Standup)
 
 [Day 2 - Retro]()
 
