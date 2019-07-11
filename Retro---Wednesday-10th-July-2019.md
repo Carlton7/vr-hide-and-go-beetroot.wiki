@@ -6,7 +6,7 @@
 - Turned objects into UI buttons. The object will now register a click but wont act upon it.
 
 ## What went well?
- -Started pairing for the first time during this project, there was a noticeable difference in problem solving within the environment design branch and the object functionality branch.
+- Started pairing for the first time during this project, there was a noticeable difference in problem solving within the environment design branch and the object functionality branch.
 - Far better understanding of unity and especially the online unity documentation.
 
 ## What do we want to improve on?
