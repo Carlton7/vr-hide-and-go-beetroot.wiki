@@ -8,11 +8,11 @@ Welcome to the vr-ladyrinth wiki!
 
 [Day 2 - StandUp](https://github.com/Carlton7/vr-hide-and-go-leek/wiki/9th-July-Standup)
 
-[Day 2 - Retro]()
+[Day 2 - Retro](https://github.com/Carlton7/vr-hide-and-go-leek/wiki/Retro---Tuesday-9th-July-2019)
 
-[Day 3 - StandUp]()
+[Day 3 - StandUp](https://github.com/Carlton7/vr-hide-and-go-leek/wiki/Standup---Wednesday-10th-July-2019)
 
-[Day 3 - Retro]()
+[Day 3 - Retro](https://github.com/Carlton7/vr-hide-and-go-leek/wiki/Retro---Wednesday-10th-July-2019)
 
 #### Sprint 2
 [Day 1 - Standup]()
