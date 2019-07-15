@@ -16,4 +16,4 @@
 ## What are our objectives for tomorrow?
 * Game Design meeting
 * Leaderboard
-* Maze generator / treasure placement/ difficulty settings
+* Maze generator 
