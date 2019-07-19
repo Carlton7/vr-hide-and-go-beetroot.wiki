@@ -22,7 +22,7 @@ Welcome to the vr-ladyrinth wiki!
 
 [Day 5 - Retro](https://github.com/Carlton7/vr-hide-and-go-leek/wiki/Approach,-Friday-12th-July)
 
-[Day 6 - Standup]()
+[Day 6 - Standup](https://github.com/Carlton7/vr-hide-and-go-leek/wiki/15th-July-Standup)
 
 [Day 6 - Retro]()
 
