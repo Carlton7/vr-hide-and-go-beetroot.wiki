@@ -14,29 +14,24 @@ Welcome to the vr-ladyrinth wiki!
 
 [Day 3 - Retro](https://github.com/Carlton7/vr-hide-and-go-leek/wiki/Retro---Wednesday-10th-July-2019)
 
-#### Sprint 2
-[Day 1 - Standup]()
+[Day 4 - Standup]()
 
-[Day 1 - Retro]()
+[Day 4 - Retro]()
 
-[Day 2 - Retro]()
+[Day 5 - Standup]()
 
-#### Sprint 3
+[Day 5 - Retro]()
 
-[Day 1 - Standup]()
+[Day 6 - Standup]()
 
-[Day 1 - Retro]()
+[Day 6 - Retro]()
 
-[Day 2 - Retro]()
+[Day 7 - Standup]()
 
-#### Sprint 4
+[Day 7 - Retro]()
 
-[Day 1 - Retro]()
+[Day 8 - Standup]()
 
-[Day 2 - Standup]()
+[Day 8 - Retro]()
 
-[Day 2 - Retro]()
-
-[Day 3 - Standup]()
-
-**[Project Retro]()**
+[Day 9 - Standup]()
