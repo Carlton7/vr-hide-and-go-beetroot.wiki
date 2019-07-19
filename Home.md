@@ -33,5 +33,3 @@ Day 4 - Standup
 Day 8 - Standup
 
 [Day 8 - Retro](https://github.com/Carlton7/vr-hide-and-go-leek/wiki/Retro---17th-July)
-
-[Day 9 - Standup]()
